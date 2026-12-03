@@ -82,7 +82,7 @@ function halaman(daftar) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Buku Tamu Lab</title><style>${GAYA}</style></head><body><main>
 <header><span class="lencana">Laboratorium Cloud Computing</span>
-  <h1>Buku Tamu Lab</h1><p>Selamat datang! Tinggalkan nama Anda di sini.</p></header>
+  <h1>Buku Tamu Lab</h1><p>Selamat datang! Silahkan isi nama anda.</p></header>
 <section class="kartu"><form method="post" action="/tambah">
   <label for="nama">Nama Anda</label>
   <div class="baris"><input id="nama" name="nama" placeholder="Contoh: Aqil"
